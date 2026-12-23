@@ -1,0 +1,8 @@
+﻿work/
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/
+*.qws
+*.bak
+transcript
+vsim.wlf
